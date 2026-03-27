@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+__python_deps__/
+.venv/
+dist/
+.env
+.env.local

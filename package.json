@@ -1,0 +1,22 @@
+{
+  "name": "python-backend-and-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "start": "samples start",
+    "build": "npm run build --workspaces",
+    "format": "prettier . --write",
+    "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "@squidcloud/samples": "^1.0.12",
+    "prettier": "^3.6.2"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node"
+  }
+}
