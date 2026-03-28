@@ -21,8 +21,7 @@ jobs:
         working-directory: ./backend
         run: pip install -r requirements.txt
 
-      - name: Install backend dependencies
-        working-directory: ./backend
+      - name: Install dependencies
         run: npm install
 
       - name: Build backend
