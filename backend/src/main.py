@@ -30,7 +30,7 @@ class ExampleService(SquidService):
         self, request: WebhookRequest
     ) -> dict:
         response = {
-            "message": "Pythonic hello from 'example-service-webhook'!",
+            "message": "Hello from Python 'example-service-webhook'!",
             "date": datetime.now().isoformat(),
             "app_id": self.context.get("appId"),
         }
